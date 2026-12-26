@@ -5,9 +5,7 @@ waterfall, alpha-cut pine forest, snowy ridged mountains, log cabin with
 glowing windows, and a flower meadow foreground. No models, no texture
 files — every texture is drawn in code.
 
-Built with the ten realistic-3D techniques from
-[krisuuu2/realistic-3d-prompt](https://github.com/krisuuu2/realistic-3d-prompt)
-(MIT): displacement, procedural textures, alpha-cut foliage, instancing,
+Built with ten realistic-3D techniques: displacement, procedural textures, alpha-cut foliage, instancing,
 soft shadows, subsurface scattering, planar reflection, animated normals,
 volumetric fog, emissive + bloom.
 
