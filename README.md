@@ -2,7 +2,8 @@
 
 A code-only three.js golden-hour mountain valley: reflective lake, cliff
 waterfall, alpha-cut pine forest, snowy ridged mountains, log cabin with
-glowing windows, and a flower meadow foreground. No models, no texture
+glowing windows, and a dense field of wildflowers in the foreground
+(white, yellow, pink, purple, poppy and cornflower drifts). No models, no texture
 files — every texture is drawn in code.
 
 Built with ten realistic-3D techniques: displacement, procedural textures, alpha-cut foliage, instancing,
