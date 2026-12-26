@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Realistic 3D Valley</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<div id="scene" aria-label="Interactive 3D valley: a lake below snowy mountains at golden hour, with a pine forest, a cliff waterfall and a log cabin. Drag to look around."></div>
+<div class="vignette"></div>
+<div class="hint">Drag to look around<br />Scroll or pinch to zoom</div>
+<div class="credit">Technique: <a href="https://github.com/krisuuu2/realistic-3d-prompt" target="_blank" rel="noopener">krisuuu2/realistic-3d-prompt</a> (MIT) · every texture drawn in code</div>
+<nav class="bar" aria-label="Scene controls">
+  <span class="label">Light</span>
+  <button type="button" data-preset="golden" aria-pressed="true">Golden hour</button>
+  <button type="button" data-preset="midday" aria-pressed="false">Midday</button>
+  <button type="button" data-preset="dusk" aria-pressed="false">Dusk</button>
+  <span class="sep" aria-hidden="true"></span>
+  <button type="button" id="driftBtn" aria-pressed="true">Drift</button>
+</nav>
+<div id="loading"><div><div class="t">Growing the valley</div><div class="s">Displacing mountains, planting pines, filling the lake…</div></div></div>
+<div id="error" role="alert"></div>
+
+<script src="js/three.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
